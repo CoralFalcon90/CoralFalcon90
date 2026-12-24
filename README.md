@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm CoralFalcon90
 
-<!--
-**CoralFalcon90/CoralFalcon90** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Network engineer · TypeScript
 
-Here are some ideas to get you started:
+> Good evening! Always learning something new. Mostly Go.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Off-screen
+
+- Big on blogging
+- Weekends are for side projects and long walks
+
+### Things I'm into
+
+- Linux
+- APIs
+
+### Things I build with
+
+- Kotlin & Android, Julia, C++, PHP, Python & PyTorch, HTML & CSS, Elixir
+
+### What I'm up to
+
+- 🔨 Building a parser for an obscure format
+- 🧪 Exploring web performance
